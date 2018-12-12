@@ -1,0 +1,1 @@
+TODO - information about how to create/define receipt layouts
